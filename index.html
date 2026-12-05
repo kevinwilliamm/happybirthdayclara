@@ -1,26 +1,28 @@
 
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy 20th Birthday, Clara Sayang!</title>
+<title>Happy 20th Birthday, Clara Sayang ♡</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap');
 
 :root {
   --pink: #ff8fab;
-  --pink-light: #ffe0e9;
-  --purple: #cdb4db;
-  --yellow: #fff0a8;
-  --blue: #bde0fe;
-  --green: #caffbf;
-  --text: #70445d;
+  --deep-pink: #e96d9a;
+  --purple: #b99bd6;
+  --cream: #fff5df;
+  --text: #80556d;
 }
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -31,18 +33,23 @@ body {
   color: var(--text);
   background: linear-gradient(
     135deg,
-    #fff1f5,
+    #fff0f5,
     #f5eaff,
-    #e9f6ff,
-    #fff8dc
+    #eaf7ff,
+    #fff8df
   );
   background-size: 300% 300%;
-  animation: backgroundMove 12s ease infinite;
+  animation: backgroundMove 16s ease infinite;
 }
 
 button {
   font: inherit;
   cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 3px solid #a88ad1;
+  outline-offset: 5px;
 }
 
 .page {
@@ -51,24 +58,24 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 35px 18px;
+  padding: 45px 18px;
   overflow: hidden;
 }
 
 .container {
   position: relative;
   z-index: 2;
-  width: min(100%, 650px);
+  width: min(100%, 700px);
   text-align: center;
 }
 
 .eyebrow {
   display: inline-block;
-  padding: 9px 18px;
+  padding: 10px 19px;
   border-radius: 30px;
   background: #ffffffb8;
-  border: 1px solid #ffffff;
-  font-size: 12px;
+  border: 1px solid white;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -79,8 +86,8 @@ button {
 h1 {
   margin: 22px 0 12px;
   font-family: 'Pacifico', cursive;
-  font-size: clamp(36px, 8vw, 68px);
-  line-height: 1.3;
+  font-size: clamp(36px, 8vw, 66px);
+  line-height: 1.35;
   color: #ec709b;
   text-shadow: 3px 4px 0 #ffffffa6;
   animation: fadeUp 1s ease .15s both;
@@ -89,41 +96,55 @@ h1 {
 h1 span {
   display: block;
   color: #a88ad1;
+  font-size: .88em;
 }
 
 .subtitle {
+  max-width: 480px;
   margin: 0 auto;
-  max-width: 460px;
   font-size: 15px;
-  line-height: 1.8;
+  line-height: 1.9;
   color: #9a718a;
   animation: fadeUp 1s ease .3s both;
 }
 
+/* Floating flowers and hearts */
+
+.float-item {
+  position: fixed;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+  animation: floatAround 8s ease-in-out infinite;
+}
+
+/* Birthday cake */
+
 .cake-area {
   position: relative;
-  height: 305px;
+  height: 340px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 5px auto 0;
+  margin: 8px auto 0;
 }
 
 .cake {
   position: relative;
-  width: 240px;
-  height: 220px;
+  width: 280px;
+  height: 285px;
   animation: cakeFloat 3s ease-in-out infinite;
+  transform-origin: center bottom;
 }
 
 .plate {
   position: absolute;
   bottom: 8px;
   left: 50%;
-  width: 275px;
-  height: 25px;
+  width: 320px;
+  height: 27px;
   transform: translateX(-50%);
-  background: #ffffff;
+  background: #fff;
   border-radius: 50%;
   box-shadow: 0 8px 0 #e7d7e8;
 }
@@ -132,32 +153,32 @@ h1 span {
   position: absolute;
   bottom: 30px;
   left: 10px;
-  width: 220px;
-  height: 85px;
-  background: #f4a9bd;
+  width: 260px;
+  height: 95px;
   border-radius: 12px 12px 18px 18px;
-  border-bottom: 10px solid #e98ca8;
+  background: #f4a9bd;
+  border-bottom: 11px solid #e98ca8;
   box-shadow: inset 0 8px 0 #ffd7e3;
 }
 
 .cake-bottom::before {
   content: "";
   position: absolute;
-  top: 18px;
+  top: 20px;
   left: 0;
   width: 100%;
-  height: 12px;
+  height: 13px;
   background: #fff0f4;
 }
 
 .cake-top {
   position: absolute;
-  bottom: 112px;
-  left: 25px;
-  width: 190px;
-  height: 65px;
-  background: #ffe3a5;
+  bottom: 119px;
+  left: 30px;
+  width: 220px;
+  height: 70px;
   border-radius: 12px 12px 15px 15px;
+  background: #ffe3a5;
   border-bottom: 9px solid #f6c97b;
   box-shadow: inset 0 8px 0 #fff4d4;
 }
@@ -177,105 +198,174 @@ h1 span {
   content: "";
   position: absolute;
   top: 8px;
-  width: 14px;
-  height: 23px;
+  width: 15px;
+  height: 24px;
   background: #fff9e9;
   border-radius: 0 0 10px 10px;
 }
 
 .icing::before {
-  left: 35px;
+  left: 40px;
 }
 
 .icing::after {
   right: 40px;
-  height: 16px;
+  height: 18px;
+}
+
+.cake-decoration {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 7px;
+}
+
+.candles {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: 186px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 5px;
+  width: 240px;
+  transform: translateX(-50%);
 }
 
 .candle {
-  position: absolute;
-  bottom: 174px;
-  left: 50%;
-  width: 13px;
-  height: 47px;
-  transform: translateX(-50%);
-  border-radius: 5px;
+  position: relative;
+  width: 8px;
+  height: 53px;
+  flex: 0 0 8px;
+  border-radius: 4px 4px 2px 2px;
   background: repeating-linear-gradient(
     135deg,
-    #fff 0 5px,
-    #ff9bb7 5px 10px
+    #fff 0 4px,
+    #ff91b3 4px 8px
   );
-  z-index: 4;
+  box-shadow: 0 2px 3px #d58cae50;
+  transform-origin: center bottom;
+}
+
+.candle:nth-child(3n) {
+  background: repeating-linear-gradient(
+    135deg,
+    #fff 0 4px,
+    #b99bd6 4px 8px
+  );
+}
+
+.candle:nth-child(3n + 1) {
+  background: repeating-linear-gradient(
+    135deg,
+    #fff 0 4px,
+    #83c8f2 4px 8px
+  );
+}
+
+.candle:nth-child(odd) {
+  height: 47px;
 }
 
 .flame {
   position: absolute;
   left: 50%;
-  top: -29px;
-  width: 21px;
-  height: 29px;
+  top: -26px;
+  width: 13px;
+  height: 23px;
   transform: translateX(-50%);
+  transform-origin: center bottom;
   border-radius: 50% 50% 50% 10%;
-  background: linear-gradient(#fff7a1, #ff9f43, #ff6b6b);
-  box-shadow: 0 0 20px #ffbf69;
-  animation: flameFlicker .4s ease-in-out infinite alternate;
+  background: linear-gradient(
+    #fff7a1,
+    #ffbd59,
+    #ff805b
+  );
+  box-shadow: 0 0 10px #ffcb75, 0 0 20px #ffb76b88;
+  animation: flameFlicker .35s ease-in-out infinite alternate;
 }
 
-.cake-extinguished .flame {
-  display: none;
-}
-
-.cake-extinguished .candle {
-  animation: candleBlow .7s ease-out;
-}
-
-.cake-extinguished .cake {
-  animation: cakeCelebrate .7s ease;
-}
-
-.sprinkle {
+.flame::after {
+  content: "";
   position: absolute;
-  z-index: 2;
-  width: 7px;
-  height: 7px;
+  width: 5px;
+  height: 10px;
+  left: 4px;
+  top: 5px;
   border-radius: 50%;
+  background: #fff9d9;
+}
+
+.candle.blown {
+  animation: candleDisappear .8s ease-out forwards;
+}
+
+.candle.blown .flame {
+  animation: flameBlow 1.15s ease-in forwards;
+}
+
+.smoke {
+  position: absolute;
+  left: 50%;
+  top: -35px;
+  width: 10px;
+  height: 20px;
+  border-radius: 50%;
+  background: #c7b9c9;
+  opacity: 0;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.candle.blown .smoke {
+  animation: smokeRise 2.2s ease-out forwards;
+}
+
+.cake-extinguished {
+  animation: cakeCelebrate .8s ease;
 }
 
 .cake-sparkle {
   position: absolute;
-  font-size: 25px;
+  font-size: 27px;
   animation: sparkle 2s ease-in-out infinite;
 }
 
 .cake-sparkle.one {
-  left: 8%;
+  left: 5%;
   top: 25%;
 }
 
 .cake-sparkle.two {
-  right: 8%;
+  right: 5%;
   top: 30%;
   animation-delay: .7s;
 }
 
 .cake-sparkle.three {
-  left: 15%;
+  left: 12%;
   bottom: 20%;
   animation-delay: 1s;
 }
+
+/* Buttons */
 
 .action-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 16px 28px;
+  padding: 17px 29px;
   border: 0;
   border-radius: 50px;
   background: linear-gradient(135deg, #ff8fab, #ed78a9);
   color: white;
   font-weight: 700;
-  font-size: 15px;
+  font-size: 14px;
   box-shadow: 0 8px 0 #df6b98, 0 15px 30px #e58aa64a;
   transition: transform .2s, box-shadow .2s;
 }
@@ -296,34 +386,141 @@ h1 span {
   color: #b18da4;
 }
 
+/* Bouquet gift */
+
+.bouquet-scene {
+  position: relative;
+  width: 100%;
+  height: 0;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.bouquet {
+  position: absolute;
+  left: 50%;
+  top: -170px;
+  width: 220px;
+  height: 250px;
+  transform: translate(-50%, 180px) scale(.3) rotate(-12deg);
+  opacity: 0;
+}
+
+.bouquet.show {
+  animation: bouquetPresent 2.2s cubic-bezier(.18,.75,.3,1.2) forwards;
+}
+
+.bouquet .flower {
+  position: absolute;
+  font-size: 53px;
+  filter: drop-shadow(0 5px 4px #b887a244);
+  transform-origin: center bottom;
+}
+
+.flower.f1 { left: 26px; top: 5px; }
+.flower.f2 { left: 76px; top: -20px; }
+.flower.f3 { left: 126px; top: 5px; }
+.flower.f4 { left: 54px; top: 42px; }
+.flower.f5 { left: 105px; top: 43px; }
+.flower.f6 { left: 2px; top: 45px; }
+.flower.f7 { left: 148px; top: 45px; }
+
+.bouquet-wrap {
+  position: absolute;
+  left: 50%;
+  top: 92px;
+  width: 145px;
+  height: 125px;
+  transform: translateX(-50%);
+  background: linear-gradient(130deg, #ffb4cc, #f28eae);
+  clip-path: polygon(0 0, 100% 0, 70% 100%, 30% 100%);
+  filter: drop-shadow(0 8px 5px #b887a244);
+}
+
+.bouquet-wrap::after {
+  content: "♡";
+  position: absolute;
+  left: 50%;
+  top: 25px;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 36px;
+}
+
+.bouquet-ribbon {
+  position: absolute;
+  left: 50%;
+  top: 168px;
+  width: 125px;
+  height: 12px;
+  transform: translateX(-50%) rotate(-8deg);
+  border-radius: 10px;
+  background: #d47ba5;
+}
+
+.bouquet-ribbon::before,
+.bouquet-ribbon::after {
+  content: "";
+  position: absolute;
+  top: -14px;
+  width: 30px;
+  height: 28px;
+  border: 7px solid #d47ba5;
+  border-radius: 50% 50% 50% 10%;
+}
+
+.bouquet-ribbon::before {
+  left: 18px;
+  transform: rotate(-25deg);
+}
+
+.bouquet-ribbon::after {
+  right: 18px;
+  transform: rotate(25deg);
+}
+
+.bouquet-stem {
+  position: absolute;
+  left: 50%;
+  top: 110px;
+  width: 8px;
+  height: 90px;
+  transform: translateX(-50%) rotate(3deg);
+  background: #9ccf9d;
+  border-radius: 10px;
+}
+
+/* Birthday letter */
+
 .message {
   display: none;
-  margin: 30px auto 0;
-  padding: 28px 25px;
-  border: 2px solid #ffffff;
+  margin: 32px auto 0;
+  padding: 30px 25px;
+  border: 2px solid white;
   border-radius: 28px;
-  background: #ffffffb8;
+  background: #ffffffc9;
   box-shadow: 0 15px 50px #dca4c12b;
   backdrop-filter: blur(12px);
-  animation: messageReveal 1s ease both;
 }
 
 .message.show {
   display: block;
+  animation: messageReveal 1s ease both;
 }
 
 .message h2 {
-  margin: 0 0 15px;
+  margin: 0 0 18px;
   font-family: 'Pacifico', cursive;
-  font-size: clamp(24px, 5vw, 36px);
+  font-size: clamp(25px, 5vw, 37px);
   color: #ec709b;
 }
 
 .message p {
-  margin: 0 auto 14px;
-  max-width: 470px;
+  max-width: 490px;
+  margin: 0 auto 16px;
   font-size: 14px;
-  line-height: 1.9;
+  line-height: 2;
   color: #936a83;
 }
 
@@ -331,11 +528,11 @@ h1 span {
   margin-top: 22px;
   font-family: 'Pacifico', cursive;
   color: #b18bcf;
-  font-size: 22px;
+  font-size: 23px;
 }
 
 .replay {
-  margin-top: 15px;
+  margin-top: 20px;
   padding: 12px 22px;
   border: 1px solid #f4b2ca;
   border-radius: 30px;
@@ -354,13 +551,7 @@ h1 span {
   color: #b18da4;
 }
 
-.float-item {
-  position: fixed;
-  z-index: 1;
-  pointer-events: none;
-  user-select: none;
-  animation: floatAround 8s ease-in-out infinite;
-}
+/* Celebration particles */
 
 .confetti {
   position: fixed;
@@ -377,6 +568,16 @@ h1 span {
   animation: burst 1.5s ease-out forwards;
 }
 
+.heart-float {
+  position: fixed;
+  z-index: 6;
+  bottom: -50px;
+  pointer-events: none;
+  animation: heartRise 4s ease-out forwards;
+}
+
+/* Animations */
+
 @keyframes backgroundMove {
   0%,100% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
@@ -389,18 +590,57 @@ h1 span {
 
 @keyframes cakeFloat {
   0%,100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
+  50% { transform: translateY(-7px); }
 }
 
 @keyframes flameFlicker {
-  from { transform: translateX(-50%) rotate(-4deg) scale(1); }
-  to { transform: translateX(-50%) rotate(4deg) scale(1.12); }
+  from { transform: translateX(-50%) rotate(-5deg) scale(1); }
+  to { transform: translateX(-50%) rotate(5deg) scale(1.12); }
 }
 
-@keyframes candleBlow {
-  0% { transform: translateX(-50%) scale(1); }
-  35% { transform: translateX(-50%) scale(1.25, .75); }
-  100% { transform: translateX(-50%) scale(0); }
+@keyframes flameBlow {
+  0% {
+    transform: translateX(-50%) scale(1);
+    opacity: 1;
+  }
+  25% {
+    transform: translateX(-50%) translateX(7px) scale(1.2,.8) rotate(25deg);
+    opacity: 1;
+  }
+  45% {
+    transform: translateX(-50%) translateX(-8px) scale(1.3,.6) rotate(-25deg);
+    opacity: .95;
+  }
+  65% {
+    transform: translateX(-50%) translateX(5px) scale(.8,.5) rotate(20deg);
+    opacity: .7;
+  }
+  82% {
+    transform: translateX(-50%) scale(.3,.2);
+    opacity: .3;
+  }
+  100% {
+    transform: translateX(-50%) scale(0);
+    opacity: 0;
+  }
+}
+
+@keyframes candleDisappear {
+  0% { transform: translateY(0) rotate(0); opacity: 1; }
+  60% { transform: translateY(-3px) rotate(3deg); opacity: 1; }
+  100% { transform: translateY(8px) rotate(-3deg); opacity: 1; }
+}
+
+@keyframes smokeRise {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(0) scale(.5);
+  }
+  20% { opacity: .55; }
+  100% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-45px) scale(2);
+  }
 }
 
 @keyframes cakeCelebrate {
@@ -419,6 +659,32 @@ h1 span {
   50% { transform: translateY(-35px) rotate(8deg); }
 }
 
+@keyframes bouquetPresent {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 180px) scale(.3) rotate(-12deg);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -35px) scale(1.08) rotate(5deg);
+  }
+  70% {
+    transform: translate(-50%, -10px) scale(.96) rotate(-3deg);
+  }
+  85% {
+    transform: translate(-50%, -20px) scale(1.02) rotate(2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -15px) scale(1) rotate(0);
+  }
+}
+
+@keyframes messageReveal {
+  from { opacity: 0; transform: translateY(25px) scale(.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
 @keyframes confettiFall {
   to {
     transform: translateY(110vh) rotate(720deg);
@@ -433,19 +699,26 @@ h1 span {
   }
 }
 
-@keyframes messageReveal {
-  from { opacity: 0; transform: translateY(25px) scale(.95); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+@keyframes heartRise {
+  0% {
+    transform: translateY(0) scale(.6) rotate(-10deg);
+    opacity: 0;
+  }
+  15% { opacity: 1; }
+  100% {
+    transform: translateY(-110vh) scale(1.4) rotate(30deg);
+    opacity: 0;
+  }
 }
 
 @media (max-width: 480px) {
   .page {
-    padding: 28px 16px;
+    padding: 30px 14px;
   }
 
   .cake-area {
-    height: 260px;
-    transform: scale(.9);
+    height: 300px;
+    transform: scale(.83);
     margin: -5px auto;
   }
 
@@ -455,6 +728,10 @@ h1 span {
 
   .subtitle {
     font-size: 14px;
+  }
+
+  .bouquet {
+    transform: translate(-50%, 180px) scale(.3);
   }
 }
 
@@ -472,7 +749,9 @@ h1 span {
 <div class="page">
   <main class="container">
 
-    <div class="eyebrow">A little birthday surprise ✨</div>
+    <div class="eyebrow">
+      A little birthday surprise for you ✨
+    </div>
 
     <h1>
       Happy 20th Birthday!
@@ -480,9 +759,10 @@ h1 span {
     </h1>
 
     <p class="subtitle">
-      Hari ini adalah hari yang spesial untuk seseorang
-      yang membuat dunia terasa lebih indah.
-      Ada kejutan kecil yang sudah aku siapkan untuk kamu.
+      Today is all about you, my sweetest girl.
+      I made a little surprise to celebrate your special day.
+      So close your eyes, make a wish, and get ready for
+      a little bit of birthday magic. 💗
     </p>
 
     <div class="cake-area" id="cakeArea">
@@ -496,63 +776,98 @@ h1 span {
         <div class="plate"></div>
 
         <div class="cake-bottom">
-          <span class="sprinkle" style="top:30px;left:25px;background:#fff0a8"></span>
-          <span class="sprinkle" style="top:45px;left:80px;background:#cdb4db"></span>
-          <span class="sprinkle" style="top:30px;left:145px;background:#bde0fe"></span>
-          <span class="sprinkle" style="top:50px;left:185px;background:#caffbf"></span>
+          <div class="cake-decoration">♡ ✦ ♡ ✦ ♡</div>
         </div>
 
         <div class="cake-top">
           <div class="icing"></div>
-          <span class="sprinkle" style="top:32px;left:35px;background:#ff8fab"></span>
-          <span class="sprinkle" style="top:40px;left:85px;background:#bde0fe"></span>
-          <span class="sprinkle" style="top:30px;left:145px;background:#cdb4db"></span>
+          <div class="cake-decoration">🌸 ♡ 🌸</div>
         </div>
 
-        <div class="candle" id="candle">
-          <div class="flame" id="flame"></div>
-        </div>
+        <div class="candles" id="candles"></div>
 
       </div>
     </div>
 
     <button class="action-button" id="blowButton">
       <span>💨</span>
-      Tiup Lilinnya, Sayang!
+      Blow Out Your Candles, My Love!
     </button>
 
     <p class="hint" id="hint">
-      Make a wish, close your eyes, and blow ♡
+      Make a wish, sweetheart. Your wish deserves to come true. ♡
     </p>
+
+    <!-- Bouquet appears after the candles go out -->
+
+    <div class="bouquet-scene">
+      <div class="bouquet" id="bouquet">
+
+        <span class="flower f1">🌸</span>
+        <span class="flower f2">🌷</span>
+        <span class="flower f3">🌹</span>
+        <span class="flower f4">🌼</span>
+        <span class="flower f5">🌸</span>
+        <span class="flower f6">🌷</span>
+        <span class="flower f7">🌺</span>
+
+        <div class="bouquet-stem"></div>
+        <div class="bouquet-wrap"></div>
+        <div class="bouquet-ribbon"></div>
+
+      </div>
+    </div>
+
+    <!-- Birthday letter -->
 
     <section class="message" id="message">
 
       <h2>Happy Birthday, My Love! 💗</h2>
 
       <p>
-        Selamat ulang tahun yang ke-20, Clara Sayang.
-        Semoga di usia yang baru ini, kamu selalu dikelilingi
-        kebahagiaan, kesehatan, dan hal-hal indah yang kamu impikan.
+        Happy 20th birthday, Clara Sayang.
+        Twenty looks so beautiful on you, and I hope this new
+        chapter brings you endless happiness, good health,
+        and all the little things your heart has been wishing for.
       </p>
 
       <p>
-        Terima kasih sudah hadir dalam hidupku dan menjadi
-        salah satu alasan aku tersenyum setiap hari.
-        Aku berharap bisa terus menemani kamu, merayakan
-        banyak ulang tahun berikutnya, dan membuat lebih
-        banyak kenangan indah bersama.
+        Thank you for being my favorite person,
+        my sweetest little blessing, and one of the biggest
+        reasons behind my smiles. You make ordinary days
+        feel special just by being in them.
+      </p>
+
+      <p>
+        I wish I could give you a real bouquet right now,
+        hold your hand, and tell you how much you mean to me.
+        So here's a little bouquet from me to you,
+        with all the love I wish I could wrap around you.
       </p>
 
       <p>
         Semoga semua doa baikmu satu per satu menjadi nyata.
-        Jangan lupa bahagia, jangan lupa jaga diri,
-        dan jangan pernah merasa sendirian.
-        Aku selalu mendoakan yang terbaik untuk kamu.
+        I hope you always feel loved, appreciated,
+        and never forget how precious you are to me.
+        Aku akan selalu mendoakan yang terbaik untuk kamu.
       </p>
 
       <p>
-        I love you more than words can say.
-        You deserve all the happiness in this world.
+        May your days be filled with sunshine,
+        your heart with peace, and your life with beautiful
+        memories. I hope I get to celebrate many more
+        birthdays with you, my love.
+      </p>
+
+      <p>
+        You deserve all the flowers in the world,
+        all the sweetest kisses, and all the happiness
+        this little world can give you.
+      </p>
+
+      <p>
+        I love you more than words can ever say.
+        Happy birthday, my favorite girl. ♡
       </p>
 
       <div class="signature">
@@ -560,13 +875,13 @@ h1 span {
       </div>
 
       <button class="replay" id="replayButton">
-        ↻ Ulangi Kejutannya
+        ↻ Let's Celebrate Again!
       </button>
 
     </section>
 
     <div class="footer">
-      Made with love, just for you ♡
+      Made with love, just for Clara Sayang ♡
     </div>
 
   </main>
@@ -576,11 +891,15 @@ h1 span {
 const blowButton = document.getElementById('blowButton');
 const replayButton = document.getElementById('replayButton');
 const cakeArea = document.getElementById('cakeArea');
+const cake = document.getElementById('cake');
+const candlesContainer = document.getElementById('candles');
+const bouquet = document.getElementById('bouquet');
 const message = document.getElementById('message');
 const hint = document.getElementById('hint');
 
 let finished = false;
 let confettiTimer = null;
+let celebrationTimer = null;
 
 const decorations = [
   '🌸', '🌷', '🌼', '🌺', '💗',
@@ -592,13 +911,38 @@ const colors = [
   '#caffbf', '#fff0a8', '#f4a9bd'
 ];
 
+/* Create 20 birthday candles */
+
+function createCandles() {
+  candlesContainer.innerHTML = '';
+
+  for (let i = 0; i < 20; i++) {
+    const candle = document.createElement('div');
+    candle.className = 'candle';
+
+    const flame = document.createElement('div');
+    flame.className = 'flame';
+
+    const smoke = document.createElement('div');
+    smoke.className = 'smoke';
+
+    candle.appendChild(flame);
+    candle.appendChild(smoke);
+    candlesContainer.appendChild(candle);
+  }
+}
+
+/* Floating decorations */
+
 function makeFloatingDecorations() {
+  document.querySelectorAll('.float-item').forEach(item => item.remove());
+
   for (let i = 0; i < 24; i++) {
     const item = document.createElement('span');
     item.className = 'float-item';
-    item.textContent = decorations[
-      Math.floor(Math.random() * decorations.length)
-    ];
+
+    item.textContent =
+      decorations[Math.floor(Math.random() * decorations.length)];
 
     item.style.left = Math.random() * 100 + 'vw';
     item.style.top = Math.random() * 100 + 'vh';
@@ -609,6 +953,8 @@ function makeFloatingDecorations() {
     document.body.appendChild(item);
   }
 }
+
+/* Confetti */
 
 function makeConfetti(amount = 150) {
   for (let i = 0; i < amount; i++) {
@@ -631,6 +977,8 @@ function makeConfetti(amount = 150) {
   }
 }
 
+/* Flowers and hearts burst from the cake */
+
 function makeBurst() {
   const center = cakeArea.getBoundingClientRect();
 
@@ -641,9 +989,8 @@ function makeBurst() {
     const item = document.createElement('span');
     item.className = 'burst-item';
 
-    item.textContent = decorations[
-      Math.floor(Math.random() * decorations.length)
-    ];
+    item.textContent =
+      decorations[Math.floor(Math.random() * decorations.length)];
 
     item.style.left = x + 'px';
     item.style.top = y + 'px';
@@ -661,44 +1008,114 @@ function makeBurst() {
   }
 }
 
+/* Floating hearts */
+
+function makeFloatingHearts(amount = 25) {
+  for (let i = 0; i < amount; i++) {
+    const heart = document.createElement('span');
+    heart.className = 'heart-float';
+
+    heart.textContent = ['♡', '💗', '💕', '💖'][
+      Math.floor(Math.random() * 4)
+    ];
+
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.fontSize = (18 + Math.random() * 28) + 'px';
+    heart.style.animationDelay = Math.random() * 2 + 's';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6500);
+  }
+}
+
+/* Blow out the candles one by one */
+
 function blowCandles() {
   if (finished) return;
 
   finished = true;
+  blowButton.disabled = true;
+  blowButton.style.opacity = '.65';
+  blowButton.style.cursor = 'default';
 
-  document.getElementById('cake').classList.add('cake-extinguished');
+  hint.textContent =
+    'Make your wish, my love... let the birthday magic begin! ✨';
 
-  blowButton.style.display = 'none';
-  hint.textContent = 'Yay! Your wish is on its way to the stars ✨';
+  const candles = [...candlesContainer.children];
 
-  makeConfetti(180);
-  makeBurst();
+  candles.forEach((candle, index) => {
+    setTimeout(() => {
+      candle.classList.add('blown');
+    }, index * 180);
+  });
+
+  /*
+    20 candles × 180ms = 3.6 seconds.
+    The last flame takes about 1.15 seconds to disappear.
+  */
 
   setTimeout(() => {
-    message.classList.add('show');
+    cake.classList.add('cake-extinguished');
 
-    message.scrollIntoView({
-      behavior: 'smooth',
-      block: 'center'
-    });
-  }, 1000);
+    hint.textContent =
+      'Your wish is on its way to the stars, sweetheart. ♡';
 
-  confettiTimer = setInterval(() => {
-    makeConfetti(35);
-  }, 4500);
+    makeConfetti(180);
+    makeBurst();
+    makeFloatingHearts(35);
+
+    bouquet.classList.add('show');
+
+    /*
+      The bouquet appears first.
+      The letter comes after the bouquet animation.
+    */
+
+    setTimeout(() => {
+      message.classList.add('show');
+
+      message.scrollIntoView({
+        behavior: 'smooth',
+        block: 'center'
+      });
+    }, 1800);
+
+    confettiTimer = setInterval(() => {
+      makeConfetti(30);
+    }, 4500);
+
+    celebrationTimer = setInterval(() => {
+      makeFloatingHearts(12);
+    }, 3500);
+
+  }, 5000);
 }
+
+/* Replay the whole birthday surprise */
 
 function replayBirthday() {
   finished = false;
 
   clearInterval(confettiTimer);
+  clearInterval(celebrationTimer);
 
-  document.getElementById('cake').classList.remove('cake-extinguished');
+  document.querySelectorAll('.confetti').forEach(item => item.remove());
+  document.querySelectorAll('.burst-item').forEach(item => item.remove());
+  document.querySelectorAll('.heart-float').forEach(item => item.remove());
 
+  cake.classList.remove('cake-extinguished');
+  bouquet.classList.remove('show');
   message.classList.remove('show');
-  blowButton.style.display = 'inline-flex';
 
-  hint.textContent = 'Make a wish, close your eyes, and blow ♡';
+  blowButton.disabled = false;
+  blowButton.style.opacity = '1';
+  blowButton.style.cursor = 'pointer';
+
+  hint.textContent =
+    'Make a wish, sweetheart. Your wish deserves to come true. ♡';
+
+  createCandles();
 
   window.scrollTo({
     top: 0,
@@ -709,6 +1126,7 @@ function replayBirthday() {
 blowButton.addEventListener('click', blowCandles);
 replayButton.addEventListener('click', replayBirthday);
 
+createCandles();
 makeFloatingDecorations();
 </script>
 
